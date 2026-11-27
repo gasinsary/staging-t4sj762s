@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mon compte (démo) · PICSHOP</title>
+<meta name="description" content="Espace client simulé : commandes, téléchargements et favoris de la démonstration.">
+<link rel="icon" href="images/icone.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="compte">
+<div id="haut"></div>
+<main id="contenu">
+<div class="page-tete"><div class="conteneur"><p class="fil"><a href="index.html">Accueil</a> / Mon compte (démo)</p><h1 style="font-size:clamp(30px,4vw,44px);margin:0">Mon compte</h1></div></div>
+<div class="conteneur compte">
+  <div>
+    <div class="profil-demo"><span class="avatar" aria-hidden="true"></span><div><strong>Compte de démonstration</strong><small>Accès direct, sans connexion</small></div></div>
+    <div class="compte-menu" role="tablist" aria-label="Espace client">
+      <button type="button" role="tab" data-onglet="commandes" aria-controls="panneau-commandes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg> Commandes <span class="compte-nombre" id="nb-commandes">0</span></button>
+      <button type="button" role="tab" data-onglet="telechargements" aria-controls="panneau-telechargements"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg> Téléchargements <span class="compte-nombre" id="nb-telechargements">0</span></button>
+      <button type="button" role="tab" data-onglet="favoris" aria-controls="panneau-favoris"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg> Favoris <span class="compte-nombre" id="nb-favoris">0</span></button>
+    </div>
+    <p class="mention" style="margin-top:18px">Les données de cet espace restent dans ce navigateur. <button type="button" class="lien" id="reinitialiser">Réinitialiser la démonstration</button></p>
+  </div>
+  <div>
+    <section id="panneau-commandes" role="tabpanel"></section>
+    <section id="panneau-telechargements" role="tabpanel" hidden></section>
+    <section id="panneau-favoris" role="tabpanel" hidden></section>
+  </div>
+</div>
+</main>
+<div id="bas"></div>
+<script src="produits.js"></script>
+<script src="app.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

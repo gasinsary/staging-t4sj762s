@@ -266,7 +266,7 @@ description: "Site vitrine, sur mesure, application web ou mobile, boutique, ref
             <path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path>
           </svg>
         </div>
-        <p>Maison Vellane illustre un site vitrine, Maison Avelune un parcours de réservation pour un hôtel-restaurant : deux projets concept pour des marques fictives. Voolapp est notre propre application de gestion. Le site que vous lisez est lui aussi une réalisation du studio. Par respect de la confidentialité de nos clients, certaines de nos réalisations ne sont pas publiées.</p>
+        <p>Maison Vellane illustre un site vitrine, Maison Avelune un parcours de réservation pour un hôtel-restaurant : deux projets concept pour des marques fictives. Voolapp est notre propre application de gestion, et PICSHOP une boutique en ligne de démonstration imaginée par le studio. Le site que vous lisez est lui aussi une réalisation du studio. Par respect de la confidentialité de nos clients, certaines de nos réalisations ne sont pas publiées.</p>
       </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -277,6 +277,8 @@ description: "Site vitrine, sur mesure, application web ou mobile, boutique, ref
 {% include carte-portfolio.html item=voolapp %}
           {%- assign avelune = site.projets | where: "slug", "site-hotel-restaurant-reservation-maison-avelune" | first -%}
 {% include carte-portfolio.html item=avelune %}
+          {%- assign picshop = site.projets | where: "slug", "boutique-en-ligne-mockups-picshop" | first -%}
+{% include carte-portfolio.html item=picshop %}
         </div>
         <div class="text-center mt-5">
           <a href="{{ '/portfolio/' | relative_url }}" class="btn btn-outline-primary">Voir tout le portfolio</a>

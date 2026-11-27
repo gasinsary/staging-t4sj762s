@@ -1,0 +1,16 @@
+Vérification de la démonstration PICSHOP (puppeteer-core, Chrome sans interface)
+
+- Accueil : bannière, 8 catégories, 4 nouveautés, 4 mockups gratuits, avantages, bandeau « Démonstration » visible.
+- Catalogue : 16 produits, 9 affichés puis « Voir plus », filtres catégorie, gratuit/payant, prix maximum, format PSD/Figma, recherche sans accents, puces de filtres, tri par prix et par nom, adresse ?prix=gratuit, aucun résultat.
+- Fiche produit : galerie à trois vues, licence personnelle ou commerciale à prix différent, nombre de postes, favoris, 4 produits associés, ajout au panier avec ouverture du panier latéral.
+- Panier : code faux refusé, BIENVENUE10 accepté (75,00 € → remise 7,50 € → 67,50 € TTC, 56,25 € HT, 11,25 € de TVA), changement de licence, postes, suppression, état conservé après rechargement.
+- Paiement : champs obligatoires et e-mail vérifiés, retour à l’étape 1 sans perte, choix carte / PayPal / virement sans aucun champ bancaire, confirmation avec numéro de commande, panier vidé, coordonnées effacées et jamais écrites en localStorage, téléchargement simulé.
+- Mon compte (démo) : accès direct sans mot de passe, commandes, téléchargements simulés, favoris, onglet ouvert depuis l’adresse (#favoris).
+- Commande de mockups gratuits : pas de moyen de paiement demandé ; page de paiement avec panier vide gérée.
+- Mobile (390 et 320 px) : aucune page ne déborde, menu en tiroir (fermeture par Échap), filtres en tiroir avec bouton « Afficher 5 résultats », panier latéral, code promo, paiement simulé et confirmation (27,00 € TTC).
+- Stockage local bloqué (navigation privée stricte) : aucune erreur, le panier fonctionne pendant la visite.
+- Aucune erreur JavaScript, aucune ressource manquante, aucune requête vers un autre serveur.
+
+Aucun paiement, compte, téléchargement ni envoi de données réels. Rendu Jekyll de la fiche à vérifier sur la version de test après autorisation de commit.
+
+Fiche Jekyll (verifier-fiche.js) : en-tête YAML valide, projet du studio, date « Mai 2025 », 8 images 1024 × 683 (WebP et JPG de partage) sous 150 Ko, lien de service correct en production et sous le dossier de test, carte ajoutée à /creation-site-web/.

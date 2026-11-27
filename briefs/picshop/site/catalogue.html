@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Catalogue · PICSHOP (démonstration)</title>
+<meta name="description" content="Catalogue de démonstration : filtres par catégorie, prix et format, tri et recherche.">
+<link rel="icon" href="images/icone.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalogue">
+<div id="haut"></div>
+<main id="contenu">
+<div class="page-tete"><div class="conteneur"><p class="fil"><a href="index.html">Accueil</a> / Catalogue</p><h1 id="titre-catalogue" style="font-size:clamp(30px,4vw,44px)">Tous les mockups</h1><p style="margin:0;color:var(--gris)">Filtrez par support, par prix ou par format de fichier.</p></div></div>
+<div class="conteneur catalogue">
+  <aside class="filtres" id="filtres" aria-label="Filtres">
+    <div class="filtres-tete"><h2>Filtres</h2><button type="button" class="action" data-fermer aria-label="Fermer les filtres"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <form id="filtres-form">
+      <fieldset><legend>Catégorie</legend><div id="filtre-categories"></div></fieldset>
+      <fieldset><legend>Prix</legend>
+        <label class="choix"><input type="radio" name="prix" value="tous" checked>Tous</label>
+        <label class="choix"><input type="radio" name="prix" value="gratuit">Gratuits</label>
+        <label class="choix"><input type="radio" name="prix" value="payant">Payants</label>
+        <label for="prix-max" class="sr">Prix maximum</label>
+        <input class="plage" id="prix-max" type="range" min="0" max="16" step="1" value="16" style="margin-top:12px">
+        <div class="plage-valeurs"><span>0 €</span><span id="prix-max-valeur">Tous les prix</span></div>
+      </fieldset>
+      <fieldset><legend>Format</legend>
+        <label class="choix"><input type="checkbox" name="format" value="PSD">Photoshop (PSD)</label>
+        <label class="choix"><input type="checkbox" name="format" value="Figma">Figma</label>
+      </fieldset>
+    </form>
+    <div class="filtres-pied"><button type="button" class="bouton plein" id="afficher-resultats">Afficher les résultats</button></div>
+  </aside>
+  <div>
+    <form class="barre-outils" role="search">
+      <span class="resultat" id="nombre" aria-live="polite"></span>
+      <button type="button" class="bouton clair ouvrir-filtres" data-ouvrir="filtres"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filtres</button>
+      <label class="sr" for="recherche-catalogue">Rechercher dans le catalogue</label>
+      <input class="champ-recherche" id="recherche-catalogue" type="search" placeholder="Rechercher un mockup">
+      <label class="sr" for="tri">Trier</label>
+      <select id="tri"><option value="nouveautes">Plus récents</option><option value="prix-croissant">Prix croissant</option><option value="prix-decroissant">Prix décroissant</option><option value="nom">Nom (A à Z)</option></select>
+    </form>
+    <div class="puces" id="puces"></div>
+    <div class="grille grille-catalogue" id="grille"></div>
+    <div class="voir-plus" id="voir-plus"><span id="voir-plus-texte"></span><button type="button" class="bouton clair">Voir plus de mockups</button></div>
+  </div>
+</div>
+</main>
+<div id="bas"></div>
+<script src="produits.js"></script>
+<script src="app.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

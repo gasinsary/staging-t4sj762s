@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Paiement · PICSHOP (démonstration)</title>
+<meta name="description" content="Paiement simulé en trois étapes : coordonnées fictives, choix du moyen de paiement, confirmation.">
+<link rel="icon" href="images/icone.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="paiement">
+<div id="haut"></div>
+<main id="contenu">
+<div class="conteneur" style="padding-top:32px">
+  <ol class="etapes" aria-label="Étapes de la commande"><li class="active">Coordonnées</li><li>Paiement <span>simulé</span></li><li>Confirmation</li></ol>
+  <div class="vide" id="paiement-vide" hidden><p>Votre panier est vide : ajoutez un mockup pour essayer le paiement simulé.</p><a class="bouton" href="catalogue.html">Parcourir les mockups</a></div>
+  <div class="deux-colonnes" id="paiement-grille" style="padding-top:0">
+    <div>
+      <div class="avertissement"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><div><strong>Démonstration.</strong> Aucun champ n’est envoyé ni enregistré, aucun paiement n’est effectué. Utilisez des informations fictives.</div></div>
+
+      <section id="etape-1"><h2>Vos coordonnées</h2>
+        <form id="coordonnees" class="formulaire" novalidate autocomplete="off">
+          <div class="champ"><label for="prenom">Prénom</label><input id="prenom" data-requis autocomplete="off" placeholder="Camille"><p class="erreur-champ" id="erreur-prenom"></p></div>
+          <div class="champ"><label for="nom">Nom</label><input id="nom" data-requis autocomplete="off" placeholder="Exemple"><p class="erreur-champ" id="erreur-nom"></p></div>
+          <div class="champ large"><label for="email">Adresse e-mail (fictive)</label><input id="email" type="email" data-requis autocomplete="off" placeholder="camille@exemple.fr"><p class="erreur-champ" id="erreur-email"></p></div>
+          <div class="champ"><label for="entreprise">Studio ou entreprise <small style="font-weight:400">(facultatif)</small></label><input id="entreprise" autocomplete="off"></div>
+          <div class="champ"><label for="pays">Pays</label><select id="pays"><option>France</option><option>Belgique</option><option>Suisse</option><option>Canada</option><option>Luxembourg</option><option>Madagascar</option><option>Autre pays</option></select></div>
+          <div class="large"><label class="case"><input type="checkbox" id="demo-ok" data-requis>J’ai compris qu’il s’agit d’une démonstration : aucune commande réelle ne sera passée.</label><p class="erreur-champ" id="erreur-demo-ok"></p></div>
+          <div class="large etape-actions" style="margin-top:4px"><a class="bouton clair" href="panier.html">← Retour au panier</a><button class="bouton">Continuer vers le paiement</button></div>
+        </form>
+      </section>
+
+      <section id="etape-2" hidden><h2>Paiement simulé</h2>
+        <p id="gratuit-info" hidden>Votre commande ne contient que des mockups gratuits : aucun paiement n’est nécessaire.</p>
+        <div id="moyens-bloc">
+          <div class="moyens" role="radiogroup" aria-label="Moyen de paiement">
+            <label class="moyen"><input type="radio" name="moyen" value="carte" checked><span><strong>Carte bancaire</strong><small>Simulation, sans saisie de numéro</small></span><span class="logo-moyen">CB</span></label>
+            <label class="moyen"><input type="radio" name="moyen" value="paypal"><span><strong>PayPal</strong><small>Simulation, sans redirection</small></span><span class="logo-moyen">PayPal</span></label>
+            <label class="moyen"><input type="radio" name="moyen" value="virement"><span><strong>Virement bancaire</strong><small>Simulation, sans coordonnées bancaires</small></span><span class="logo-moyen">SEPA</span></label>
+          </div>
+          <div data-panneau="carte"><div class="carte-simulee" aria-hidden="true"><div class="puce-carte"></div><div class="numero">•••• •••• •••• 0000</div><small>CARTE DE DÉMONSTRATION</small></div><p class="mention">Aucun numéro de carte n’est demandé : la boutique est une maquette.</p></div>
+          <div data-panneau="paypal" hidden><p class="mention">Dans une vraie boutique, vous seriez redirigé vers PayPal. Ici, rien ne quitte la page.</p></div>
+          <div data-panneau="virement" hidden><p class="mention">Dans une vraie boutique, les coordonnées bancaires du vendeur s’afficheraient ici. Ici, aucune n’est fournie.</p></div>
+        </div>
+        <div class="etape-actions"><button type="button" class="bouton clair" id="retour-1">← Modifier mes coordonnées</button><button type="button" class="bouton" id="payer"></button></div>
+      </section>
+
+      <section id="etape-3" hidden class="confirmation"><div class="coche"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></div>
+        <h2>Merci, votre commande de démonstration est validée.</h2>
+        <p class="numero-commande">Commande <span id="numero"></span></p>
+        <p id="confirmation-total" style="font-weight:700"></p>
+        <p>Aucun paiement n’a été effectué et vos coordonnées n’ont pas été conservées. Les fichiers ci-dessous seraient disponibles dans une vraie boutique.</p>
+        <div class="telechargements" id="confirmation-fichiers"></div>
+        <div class="etape-actions" style="justify-content:center"><a class="bouton" href="compte.html#telechargements">Mon compte (démo)</a><a class="bouton clair" href="catalogue.html">Continuer mes achats</a></div>
+      </section>
+    </div>
+    <aside class="encadre" id="colonne-recap"><h2>Votre commande</h2><div id="recap-lignes"></div><div id="recap-totaux" style="margin-top:16px"></div></aside>
+  </div>
+</div>
+</main>
+<div id="bas"></div>
+<script src="produits.js"></script>
+<script src="app.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

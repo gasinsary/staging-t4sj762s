@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Panier · PICSHOP (démonstration)</title>
+<meta name="description" content="Panier de démonstration : licences, postes, code promo et calcul HT, TVA et TTC.">
+<link rel="icon" href="images/icone.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="panier">
+<div id="haut"></div>
+<main id="contenu">
+<div class="page-tete"><div class="conteneur"><p class="fil"><a href="index.html">Accueil</a> / Panier</p><h1 style="font-size:clamp(30px,4vw,44px);margin:0">Votre panier</h1></div></div>
+<div class="conteneur">
+  <div class="deux-colonnes page-panier" id="panier-plein">
+    <div id="lignes"></div>
+    <aside class="encadre" id="resume">
+      <h2>Récapitulatif</h2>
+      <div id="totaux"></div>
+      <form class="promo" id="promo-form"><label class="sr" for="code">Code promo</label><input id="code" placeholder="Code promo" autocomplete="off"><button class="bouton clair">Appliquer</button></form>
+      <p class="message-promo" id="message-promo" role="status"></p>
+      <p class="astuce">Code de démonstration : <strong>BIENVENUE10</strong> (−10 %).</p>
+      <a class="bouton plein" href="paiement.html">Passer au paiement</a>
+      <p class="mention" style="margin:12px 0 0">Prix TTC, TVA de 20 % incluse. Aucun paiement réel.</p>
+    </aside>
+  </div>
+  <div class="vide" id="panier-vide" hidden style="padding:80px 0"><p>Votre panier est vide.</p><a class="bouton" href="catalogue.html">Parcourir les mockups</a></div>
+</div>
+</main>
+<div id="bas"></div>
+<script src="produits.js"></script>
+<script src="app.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>
