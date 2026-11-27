@@ -7,8 +7,8 @@ studio: true
 
 title: "Boutique en ligne de mockups pour graphistes : PICSHOP"
 titre_court: "Boutique en ligne PICSHOP"
-titre_seo: "Création de boutique en ligne (e-commerce) : PICSHOP | Gas'in Sary"
-description: "Boutique en ligne de mockups mode : catalogue filtrable, panier, code promo et paiement simulé. Projet du studio Gas'in Sary, à Antananarivo, Madagascar."
+titre_seo: "Création de boutique en ligne, site e-commerce : PICSHOP | Gas'in Sary"
+description: "Création d'une boutique en ligne (site e-commerce) : catalogue filtrable, fiche produit, panier, paiement et espace client. Studio web à Madagascar, à distance."
 
 ordre: 0.07
 accueil: false
@@ -21,7 +21,7 @@ alt: "Boutique en ligne de mockups PICSHOP présentée sur ordinateur et télép
 largeur: 1024
 hauteur: 683
 
-intro: "PICSHOP est un projet du studio : une boutique en ligne de mockups pour graphistes, centrée sur la mode et les accessoires (t-shirts, sweats, casquettes, sacs, étiquettes de vêtements). Nous en avons conçu le logo, la direction artistique et la maquette interactive complète, du catalogue jusqu'au paiement. La boutique n'a jamais été lancée : la démonstration utilise des produits, des prix et des commandes fictifs, et ne vend rien. Aucun paiement, aucun compte et aucun téléchargement ne sont réels."
+intro: "PICSHOP est un projet du studio : une boutique en ligne de mockups pour graphistes, centrée sur la mode et les accessoires (t-shirts, sweats, casquettes, sacs, étiquettes de vêtements). Nous en avons conçu le logo, la direction artistique et la maquette interactive complète de ce site e-commerce, du catalogue jusqu'au paiement. La boutique n'a jamais été lancée : la démonstration utilise des produits, des prix et des commandes fictifs, et ne vend rien. Aucun paiement, aucun compte et aucun téléchargement ne sont réels."
 badge: "Sites & applications"
 prestation: "Boutique en ligne (e-commerce)"
 date_projet: "Mai 2025"
@@ -48,7 +48,7 @@ galerie:
   - image: /portfolio/boutique-en-ligne-mockups-picshop/img/version-mobile.webp
     alt: "Version mobile de la boutique : accueil, filtres en tiroir et étape de paiement simulé"
 
-contexte: "Les graphistes ont besoin de mockups pour présenter un logo ou un motif sur un vêtement avant même qu'il soit fabriqué. PICSHOP est né de cette idée : une boutique spécialisée dans les mockups mode et accessoires, avec des fichiers gratuits pour essayer et des fichiers payants en licence personnelle ou commerciale. Pour un produit numérique, la boutique doit répondre vite à trois questions : quel support choisir, quelle licence acheter, et comment récupérer ses fichiers. Nous avons conçu chaque écran autour de ces questions, sur ordinateur comme sur téléphone."
+contexte: "Les graphistes ont besoin de mockups pour présenter un logo ou un motif sur un vêtement avant même qu'il soit fabriqué. PICSHOP est né de cette idée : une boutique spécialisée dans les mockups mode et accessoires, avec des fichiers gratuits pour essayer et des fichiers payants en licence personnelle ou commerciale. Pour vendre en ligne un produit numérique, la boutique doit répondre vite à trois questions : quel support choisir, quelle licence acheter, et comment récupérer ses fichiers. Nous avons conçu chaque écran autour de ces questions, sur ordinateur comme sur téléphone."
 titre_etapes: "Du logo au paiement"
 etapes:
   - titre: "Une identité née du logo"
@@ -64,8 +64,8 @@ etapes:
     icone: bi-bag-check
     texte: "Le panier latéral et la page panier permettent de changer de licence, de modifier ou de retirer un article et d'essayer le code BIENVENUE10. Les totaux HT, TVA et TTC se recalculent aussitôt. Le paiement se déroule en trois étapes, puis l'espace client simulé regroupe les commandes, les téléchargements et les favoris. Aucun champ n'est transmis : les coordonnées saisies sont effacées à la confirmation."
 
-resultat: "Une maquette interactive complète, qui se parcourt de l'accueil à la confirmation de commande. Elle montre notre façon de concevoir une boutique en ligne : une identité cohérente, un catalogue lisible, des choix clairs avant l'achat et un parcours de commande pensé pour le téléphone. Le panier et les favoris sont conservés dans le navigateur du visiteur ; aucune vente, aucun compte et aucun téléchargement réels."
-appel: "Vous préparez une boutique en ligne, pour des produits physiques ou numériques ? Depuis Madagascar, Gas'in Sary conçoit des sites et des boutiques pour les entreprises et les agences francophones, à distance. Parlons de votre catalogue et du parcours d'achat dont vos clients ont besoin."
+resultat: "Une maquette interactive complète, qui se parcourt de l'accueil à la confirmation de commande. Elle montre notre façon de mener la création d'une boutique en ligne : une identité cohérente, un catalogue lisible, des choix clairs avant l'achat et un parcours de commande pensé pour le téléphone. Le panier et les favoris sont conservés dans le navigateur du visiteur ; aucune vente, aucun compte et aucun téléchargement réels."
+appel: "Vous préparez la création de votre boutique en ligne, pour des produits physiques ou numériques ? Depuis Madagascar, Gas'in Sary conçoit des sites e-commerce pour les entreprises et les agences francophones, à distance. Parlons de votre catalogue et du parcours d'achat dont vos clients ont besoin."
 service_url: /creation-site-web/
 service_libelle: "Découvrir notre service de création de site web"
 ---
